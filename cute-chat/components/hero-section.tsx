@@ -44,7 +44,7 @@ export function HeroSection() {
 
         {/* Name */}
         <h1 className="font-serif text-5xl md:text-7xl text-foreground mb-4 tracking-wide">
-          Sakura
+          Sakura!!!
         </h1>
         
         {/* Tagline */}
